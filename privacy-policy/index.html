@@ -76,7 +76,7 @@
 
     <header class="pt-16 pb-10 bg-white dark:bg-[#050505] border-b border-slate-200 dark:border-slate-800/50">
         <div class="container mx-auto px-6 max-w-4xl">
-            <span class="text-app-blue-dark dark:text-blue-500 font-semibold tracking-wider text-sm uppercase mb-2 block">Pembaruan Terakhir: Maret 2026</span>
+            <span class="text-app-blue-dark dark:text-blue-500 font-semibold tracking-wider text-sm uppercase mb-2 block">Pembaruan Terakhir: 27 Desember 2026</span>
             <h1 class="text-3xl md:text-5xl font-extrabold tracking-tight text-slate-900 dark:text-white mb-4">Kebijakan Privasi</h1>
             <p class="text-lg text-slate-600 dark:text-slate-400">Komitmen Presly Studio dalam menjaga keamanan dan kerahasiaan data finansial Anda.</p>
         </div>
@@ -96,31 +96,37 @@
                         <h2 class="text-2xl font-bold text-slate-900 dark:text-white mb-4">2. Informasi yang Kami Kumpulkan</h2>
                         <ul class="list-disc pl-5 space-y-2">
                             <li><strong>Data Finansial Input Manual:</strong> Saldo dompet, rekening, dan catatan aktivitas yang Anda ketikkan sendiri ke dalam Aplikasi.</li>
-                            <li><strong>Informasi Akun (Opsional):</strong> Jika Anda mengaktifkan fitur <em>Cloud Sync</em>, kami akan menyimpan alamat email yang tertaut untuk keperluan autentikasi dan pencadangan (backup).</li>
-                            <li><strong>Data Analitik Penggunaan:</strong> Laporan kerusakan (crash reports) anonim untuk membantu kami memperbaiki bug dan meningkatkan performa Aplikasi. Data ini tidak terkait dengan identitas pribadi atau nominal keuangan Anda.</li>
+                            <li><strong>Informasi Akun (Opsional):</strong> Jika Anda mengaktifkan fitur <em>Cloud Sync</em>, kami menyimpan nama dan alamat email akun Google Anda untuk masuk, serta salinan transaksi, investasi, kategori, dan streak Anda sebagai cadangan.</li>
+                            <li><strong>Data Iklan:</strong> Aplikasi menampilkan iklan Google AdMob, yang mengumpulkan data sendiri. Lihat bagian Iklan di bawah.</li>
                         </ul>
                     </section>
 
                     <section>
                         <h2 class="text-2xl font-bold text-slate-900 dark:text-white mb-4">3. Penyimpanan dan Keamanan Data</h2>
-                        <p>Secara *default*, seluruh data finansial Anda disimpan secara <strong>lokal</strong> di dalam memori perangkat Anda. Presly Studio tidak memiliki akses ke data lokal tersebut.</p>
-                        <p>Apabila Anda mengaktifkan sinkronisasi awan (<em>Cloud Sync</em>), data Anda akan dienkripsi secara ketat sebelum dikirim dan disimpan di server kami. Kami menggunakan standar keamanan industri untuk melindungi server dari akses yang tidak sah.</p>
+                        <p>Secara bawaan, seluruh data finansial Anda disimpan secara <strong>lokal</strong> di dalam memori perangkat Anda. Presly Studio tidak memiliki akses ke data lokal tersebut.</p>
+                        <p>Apabila Anda mengaktifkan sinkronisasi awan (<em>Cloud Sync</em>), data Anda dikirim lewat koneksi terenkripsi (HTTPS) dan disimpan di Google Firebase.</p>
                     </section>
 
                     <section>
                         <h2 class="text-2xl font-bold text-slate-900 dark:text-white mb-4">4. Penggunaan Data</h2>
-                        <p>Data yang dicadangkan di server kami murni digunakan untuk memastikan Anda tidak kehilangan data saat berganti perangkat atau melakukan instalasi ulang. <strong>Kami tidak pernah membaca, menganalisis, membagikan, menyewakan, atau menjual data finansial Anda kepada pihak ketiga mana pun (termasuk pengiklan atau institusi keuangan).</strong></p>
+                        <p>Data yang dicadangkan di Google Firebase hanya digunakan untuk memastikan Anda tidak kehilangan data saat berganti perangkat atau melakukan instalasi ulang. <strong>Kami tidak pernah membaca, menganalisis, membagikan, menyewakan, atau menjual data finansial Anda kepada pihak ketiga mana pun (termasuk pengiklan atau institusi keuangan).</strong></p>
                     </section>
 
                     <section>
-                        <h2 class="text-2xl font-bold text-slate-900 dark:text-white mb-4">5. Hak Kontrol Anda</h2>
-                        <p>Anda memiliki kendali penuh atas data Anda. Melalui menu Profil di dalam Aplikasi, Anda dapat mengekspor seluruh data Anda atau meminta penghapusan permanen akun beserta seluruh data cadangan yang ada di server kami kapan saja.</p>
+                        <h2 class="text-2xl font-bold text-slate-900 dark:text-white mb-4">5. Iklan</h2>
+                        <p>Aplikasi menampilkan iklan Google AdMob, termasuk iklan video yang bisa Anda tonton untuk membuka fitur ekspor dan sinkronisasi. AdMob dapat mengumpulkan ID iklan, alamat IP dan perkiraan lokasi yang diperoleh darinya, interaksi dengan iklan, serta data diagnostik. Data ini dikelola menurut <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer" class="text-app-blue-dark dark:text-app-blue hover:underline">kebijakan iklan Google</a>.</p>
+                        <p>Catatan keuangan yang Anda isi tidak kami kirim ke AdMob. Anda dapat mengatur ulang atau menghapus ID iklan di pengaturan Android.</p>
                     </section>
 
                     <section>
-                        <h2 class="text-2xl font-bold text-slate-900 dark:text-white mb-4">6. Hubungi Kami</h2>
+                        <h2 class="text-2xl font-bold text-slate-900 dark:text-white mb-4">6. Hak Kontrol Anda</h2>
+                        <p>Anda memiliki kendali penuh atas data Anda. Anda dapat mengekspor transaksi ke berkas CSV, atau menghapus seluruh data beserta akun Anda lewat Profil &rarr; Pengaturan Aplikasi &rarr; Hapus Semua Data. Langkah lengkapnya ada di halaman <a href="../delete-account/" class="text-app-blue-dark dark:text-app-blue hover:underline">Hapus Akun dan Data</a>.</p>
+                    </section>
+
+                    <section>
+                        <h2 class="text-2xl font-bold text-slate-900 dark:text-white mb-4">7. Hubungi Kami</h2>
                         <p>Jika Anda memiliki kekhawatiran terkait privasi data, silakan hubungi tim keamanan kami melalui:</p>
-                        <p class="mt-2 font-medium">Email: <a href="mailto:presly.studio@gmail.com" class="text-app-blue-dark dark:text-app-blue hover:underline">presly.studio@gmail.com</a></p>
+                        <p class="mt-2 font-medium">Email: <a href="mailto:preslystudio@gmail.com" class="text-app-blue-dark dark:text-app-blue hover:underline">preslystudio@gmail.com</a></p>
                     </section>
 
                 </div>
